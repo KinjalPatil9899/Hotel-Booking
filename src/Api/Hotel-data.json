@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Hotel 1",
+    "id": "hotel-1",
+    "img_url": "./images/hotel-1.jpg",
+    "location" : "Ahamedabad",
+    "rating": "3",
+    "price": "3000"
+  },
+  {
+    "name": "Hotel 2",
+    "id": "hotel-2",
+    "img_url": "./images/hotel-2.jpg",
+    "location" : "Pune",
+    "rating": "5",
+    "price": "40000"
+  },
+  {
+    "name": "Hotels 3",
+    "id": "hotels-3",
+    "img_url": "./images/hotel-3.jpg",
+    "location" : "Gandhinagar",
+    "rating": "2",
+    "price": "6000"
+  },
+  {
+    "name": "Hotels 4",
+    "id": "hotels-4",
+    "img_url": "./images/hotel-4.jpg",
+    "location" : "Ahamedabad",
+    "rating": "3",
+    "price": "3000"
+  },
+  {
+    "name": "Hotels 5",
+    "id": "hotels-5",
+    "img_url": "./images/hotel-5.jpg",
+    "location" : "Vadodara",
+    "rating": "5",
+    "price": "15000"
+  },
+  {
+    "name": "Hotels 6",
+    "id": "hotels-6",
+    "img_url": "./images/hotel-6.jpg",
+    "location" : "Surat",
+    "rating": "3",
+    "price": "20000"
+  },
+  {
+    "name": "Hotels 7",
+    "id": "hotels-7",
+    "img_url": "./images/hotel-7.jpg",
+    "location" : "Ahamedabad",
+    "rating": "3",
+    "price": "7000"
+  },
+  {
+    "name": "Hotels 8",
+    "id": "hotels-8",
+    "img_url": "./images/hotel-8.jfif",
+    "location" : "Mumbai",
+    "rating": "5",
+    "price": "14000"
+  },
+  {
+    "name": "Hotels 9",
+    "id": "hotels-9",
+    "img_url": "./images/hotel-9.jfif",
+    "location" : "Goa",
+    "rating": "3",
+    "price": "5000"
+  },
+  {
+    "name": "Hotels 10",
+    "id": "hotels-10",
+    "img_url": "./images/hotel-10.jpg",
+    "location" : "Ahamedabad",
+    "rating": "4",
+    "price": "5000"
+  },
+  {
+    "name": "Hotels 11",
+    "id": "hotels-11",
+    "img_url": "./images/hotel-11.jfif",
+    "location" : "Pune",
+    "rating": "5",
+    "price": "8000"
+  },
+  {
+    "name": "Hotels 12",
+    "id": "hotels-12",
+    "img_url": "./images/hotel-12.jpg",
+    "location" : "Vadodara",
+    "rating": "5",
+    "price": "7000"
+  },
+  {
+    "name": "Hotels 13",
+    "id": "hotels-13",
+    "img_url": "./images/hotel-13.jpg",
+    "location" : "Surat",
+    "rating": "2",
+    "price": "10000"
+  },
+  {
+    "name": "Hotels 14",
+    "id": "hotels-14",
+    "img_url": "./images/hotel-14.jpg",
+    "location" : "Ahamedabad",
+    "rating": "3",
+    "price": "3000"
+  },
+  {
+    "name": "Hotels 15",
+    "id": "hotels-15",
+    "img_url": "./images/hotel-15.jfif",
+    "location" : "Pune",
+    "rating": "2",
+    "price": "3000"
+  },
+  {
+    "name": "Hotels 16",
+    "id": "hotels-16",
+    "img_url": "./images/hotel-16.jpg",
+    "location" : "Gandhinagar",
+    "rating": "5",
+    "price": "9000"
+  },
+  {
+    "name": "Hotels 17",
+    "id": "hotels-17",
+    "img_url": "./images/hotel-17.jpg",
+    "location" : "Goa",
+    "rating": "3",
+    "price": "9000"
+  },
+  {
+    "name": "Hotels 18",
+    "id": "hotels-18",
+    "img_url": "./images/hotel-18.jpg",
+    "location" : "Ahamedabad",
+    "rating": "3",
+    "price": "4500"
+  },
+  {
+    "name": "Hotels 19",
+    "id": "hotels-19",
+    "img_url": "./images/hotel-19.jfif",
+    "location" : "Surat",
+    "rating": "3",
+    "price": "3000"
+  },
+  {
+    "name": "Hotels 20",
+    "id": "hotels-20",
+    "img_url": "./images/hotel-20.jfif",
+    "location" : "Mumbai",
+    "rating": "3",
+    "price": "6500"
+  }
+]
